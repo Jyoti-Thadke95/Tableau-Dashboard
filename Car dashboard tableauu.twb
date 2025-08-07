@@ -1,0 +1,2491 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20251.25.0520.1026                               -->
+<workbook original-version='18.1' source-build='2025.1.2 (20251.25.0520.1026)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <BasicButtonObject />
+    <CollapsiblePane />
+    <_.fcp.IndividualControlFormatting.true...IndividualControlFormatting />
+    <IntuitiveSorting />
+    <IntuitiveSorting_SP2 />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <SortTagCleanup />
+    <WindowsPersistSimpleIdentifiers />
+    <WorksheetBackgroundTransparency />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='Sheet1 (Car Sales Data)' inline='true' name='federated.15528qo1bi5ebj15x6a8z112b511' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='Car Sales Data' name='excel-direct.0pg4on707pz7pi0zw912t0ptgyw9'>
+            <connection class='excel-direct' cleaning='no' compat='no' dataRefreshTime='' filename='C:/Users/Admin/Downloads/Car Sales Data.xlsx' interpretationMode='0' password='' server='' validate='no' />
+          </named-connection>
+        </named-connections>
+        <relation connection='excel-direct.0pg4on707pz7pi0zw912t0ptgyw9' name='Sheet1' table='[Sheet1$]' type='table'>
+          <columns gridOrigin='A1:P10001:no:A1:P10001:0' header='yes' outcome='2'>
+            <column datatype='string' name='Car_id' ordinal='0' />
+            <column datatype='date' name='Date' ordinal='1' />
+            <column datatype='string' name='Customer Name' ordinal='2' />
+            <column datatype='string' name='Gender' ordinal='3' />
+            <column datatype='integer' name='Annual Income' ordinal='4' />
+            <column datatype='string' name='Dealer_Name' ordinal='5' />
+            <column datatype='string' name='Company' ordinal='6' />
+            <column datatype='string' name='Model' ordinal='7' />
+            <column datatype='string' name='Engine' ordinal='8' />
+            <column datatype='string' name='Transmission' ordinal='9' />
+            <column datatype='string' name='Color' ordinal='10' />
+            <column datatype='integer' name='Price ($)' ordinal='11' />
+            <column datatype='string' name='Dealer_No' ordinal='12' />
+            <column datatype='string' name='Body Style' ordinal='13' />
+            <column datatype='integer' name='Phone' ordinal='14' />
+            <column datatype='string' name='Dealer_Region' ordinal='15' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='integer' name='context'>0</attribute>
+              <attribute datatype='string' name='gridOrigin'>&quot;A1:P10001:no:A1:P10001:0&quot;</attribute>
+              <attribute datatype='boolean' name='header'>true</attribute>
+              <attribute datatype='integer' name='outcome'>2</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Car_id</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Car_id]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Car_id</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_8EC1F9DAED6A4C86BBBC19224F3968ED]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Date</remote-name>
+            <remote-type>7</remote-type>
+            <local-name>[Date]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Date</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;DATE&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_8EC1F9DAED6A4C86BBBC19224F3968ED]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Customer Name</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Customer Name]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Customer Name</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_8EC1F9DAED6A4C86BBBC19224F3968ED]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Gender</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Gender]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Gender</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_8EC1F9DAED6A4C86BBBC19224F3968ED]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Annual Income</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Annual Income]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Annual Income</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_8EC1F9DAED6A4C86BBBC19224F3968ED]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Dealer_Name</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Dealer_Name]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Dealer_Name</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_8EC1F9DAED6A4C86BBBC19224F3968ED]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Company</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Company]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Company</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_8EC1F9DAED6A4C86BBBC19224F3968ED]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Model</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Model]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Model</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_8EC1F9DAED6A4C86BBBC19224F3968ED]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Engine</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Engine]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Engine</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_8EC1F9DAED6A4C86BBBC19224F3968ED]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Transmission</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Transmission]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Transmission</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_8EC1F9DAED6A4C86BBBC19224F3968ED]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Color</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Color]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Color</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_8EC1F9DAED6A4C86BBBC19224F3968ED]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Price ($)</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Price ($)]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Price ($)</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_8EC1F9DAED6A4C86BBBC19224F3968ED]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Dealer_No</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Dealer_No]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Dealer_No</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_8EC1F9DAED6A4C86BBBC19224F3968ED]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Body Style</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Body Style]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Body Style</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_8EC1F9DAED6A4C86BBBC19224F3968ED]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Phone</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Phone]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Phone</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_8EC1F9DAED6A4C86BBBC19224F3968ED]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Dealer_Region</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Dealer_Region]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Dealer_Region</remote-alias>
+            <ordinal>15</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_8EC1F9DAED6A4C86BBBC19224F3968ED]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column datatype='string' name='[:Measure Names]' role='dimension' type='nominal'>
+        <aliases>
+          <alias key='&quot;[federated.15528qo1bi5ebj15x6a8z112b511].[usr:Calculation_1059190362692435968:qk]&quot;' value='YTD total sales' />
+        </aliases>
+      </column>
+      <column datatype='string' name='[Body Style]' role='dimension' type='nominal' />
+      <column caption='year to date total sales' datatype='integer' default-format='c&quot;$&quot;#,##0,,.00M;(&quot;$&quot;#,##0,,.00M)' name='[Calculation_1059190362692435968]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='sum (IF &#13;&#10;Year([Date])={fixed : max(year([Date]))}&#13;&#10;then&#13;&#10;[Price ($)]&#13;&#10;end)' />
+      </column>
+      <column caption='year on y sales growth' datatype='real' name='[Calculation_1059190362696065026]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='([Calculation_1059190362692435968]-[year to date total sales (copy)_1059190362695512065])/[year to date total sales (copy)_1059190362695512065]' />
+      </column>
+      <column caption='YTD car sold' datatype='integer' default-format='c&quot;#&quot;#,##0,.00K;(&quot;#&quot;#,##0,.00K)' name='[Calculation_1059190362699988995]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='count(IF &#13;&#10;year([Date])={max(year([Date]))}&#13;&#10;then&#13;&#10;[Car_id]&#13;&#10;end)' />
+      </column>
+      <column caption='YoY car sold Growth' datatype='real' default-format='p0.00%' name='[Calculation_1059190362701254661]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='([Calculation_1059190362699988995]-[YTD car sold (copy)_1059190362700963844])/[YTD car sold (copy)_1059190362700963844]' />
+      </column>
+      <column caption='YTD Avg Price' datatype='real' default-format='c&quot;$&quot;#,##0,.00K;(&quot;$&quot;#,##0,.00K)' name='[Calculation_1059190362703781894]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='[Calculation_1059190362692435968]/[Calculation_1059190362699988995]' />
+      </column>
+      <column caption='previous YTD Avg Price' datatype='real' name='[Calculation_1059190362704252935]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='[year to date total sales (copy)_1059190362695512065]/[YTD car sold (copy)_1059190362700963844]' />
+      </column>
+      <column caption='YoY Avg Growth' datatype='real' name='[Calculation_1059190362704887816]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='([Calculation_1059190362703781894]-[Calculation_1059190362704252935])/[Calculation_1059190362704252935]' />
+      </column>
+      <column caption='Min Date' datatype='date' name='[Calculation_1059190363065229328]' role='dimension' type='ordinal'>
+        <calculation class='tableau' formula='{MIN([Date])}' />
+      </column>
+      <column caption='Max Date' datatype='date' name='[Calculation_1059190363065479185]' role='dimension' type='ordinal'>
+        <calculation class='tableau' formula='{MAX([Date])}' />
+      </column>
+      <column caption='Car id' datatype='string' name='[Car_id]' role='dimension' type='nominal' />
+      <column datatype='string' name='[Color]' role='dimension' type='nominal' />
+      <column caption='Dealer Name' datatype='string' name='[Dealer_Name]' role='dimension' type='nominal' />
+      <column caption='Dealer No' datatype='string' name='[Dealer_No]' role='dimension' type='nominal' />
+      <column caption='Dealer Region' datatype='string' name='[Dealer_Region]' role='dimension' type='nominal' />
+      <column datatype='string' name='[Transmission]' role='dimension' type='nominal' />
+      <column caption='previous YTD car sold ' datatype='integer' name='[YTD car sold (copy)_1059190362700963844]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='count(IF &#13;&#10;year([Date])={max(year([Date]))}-1&#13;&#10;then&#13;&#10;[Car_id]&#13;&#10;end)' />
+      </column>
+      <column caption='Sheet1' datatype='table' name='[__tableau_internal_object_id__].[Sheet1_8EC1F9DAED6A4C86BBBC19224F3968ED]' role='measure' type='quantitative' />
+      <column caption=' previous year to date total sales ' datatype='integer' name='[year to date total sales (copy)_1059190362695512065]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='sum (IF &#13;&#10;Year([Date])={fixed : max(year([Date]))}-1&#13;&#10;then&#13;&#10;[Price ($)]&#13;&#10;end)' />
+      </column>
+      <column-instance column='[Body Style]' derivation='None' name='[none:Body Style:nk]' pivot='key' type='nominal' />
+      <column-instance column='[Color]' derivation='None' name='[none:Color:nk]' pivot='key' type='nominal' />
+      <column-instance column='[Transmission]' derivation='None' name='[none:Transmission:nk]' pivot='key' type='nominal' />
+      <column-instance column='[Calculation_1059190362692435968]' derivation='User' name='[usr:Calculation_1059190362692435968:qk]' pivot='key' type='quantitative' />
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[none:Body Style:nk]' palette='brown_10_0' type='palette'>
+            <map to='#9f3632'>
+              <bucket>&quot;SUV&quot;</bucket>
+            </map>
+            <map to='#bc5e3a'>
+              <bucket>&quot;Sedan&quot;</bucket>
+            </map>
+            <map to='#d18954'>
+              <bucket>&quot;Passenger&quot;</bucket>
+            </map>
+            <map to='#e6b06f'>
+              <bucket>&quot;Hatchback&quot;</bucket>
+            </map>
+            <map to='#eedbbd'>
+              <bucket>&quot;Hardtop&quot;</bucket>
+            </map>
+          </encoding>
+          <encoding attr='color' field='[none:Color:nk]&#10;[:Measure Names]' type='palette'>
+            <map-pri to='multiordinal_blue_10_0'>
+              <bucket>&quot;Black&quot;</bucket>
+            </map-pri>
+            <map-pri to='multiordinal_green_10_0'>
+              <bucket>&quot;Red&quot;</bucket>
+            </map-pri>
+            <map-pri to='multiordinal_orange_10_0'>
+              <bucket>&quot;Pale White&quot;</bucket>
+            </map-pri>
+          </encoding>
+          <encoding attr='color' field='[none:Transmission:nk]' palette='purple_10_0' type='palette'>
+            <map to='#7c4d79'>
+              <bucket>&quot;Manual&quot;</bucket>
+            </map>
+            <map to='#eec9e5'>
+              <bucket>&quot;Auto&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;India&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='Sheet1' id='Sheet1_8EC1F9DAED6A4C86BBBC19224F3968ED'>
+            <properties context=''>
+              <relation connection='excel-direct.0pg4on707pz7pi0zw912t0ptgyw9' name='Sheet1' table='[Sheet1$]' type='table'>
+                <columns gridOrigin='A1:P10001:no:A1:P10001:0' header='yes' outcome='2'>
+                  <column datatype='string' name='Car_id' ordinal='0' />
+                  <column datatype='date' name='Date' ordinal='1' />
+                  <column datatype='string' name='Customer Name' ordinal='2' />
+                  <column datatype='string' name='Gender' ordinal='3' />
+                  <column datatype='integer' name='Annual Income' ordinal='4' />
+                  <column datatype='string' name='Dealer_Name' ordinal='5' />
+                  <column datatype='string' name='Company' ordinal='6' />
+                  <column datatype='string' name='Model' ordinal='7' />
+                  <column datatype='string' name='Engine' ordinal='8' />
+                  <column datatype='string' name='Transmission' ordinal='9' />
+                  <column datatype='string' name='Color' ordinal='10' />
+                  <column datatype='integer' name='Price ($)' ordinal='11' />
+                  <column datatype='string' name='Dealer_No' ordinal='12' />
+                  <column datatype='string' name='Body Style' ordinal='13' />
+                  <column datatype='integer' name='Phone' ordinal='14' />
+                  <column datatype='string' name='Dealer_Region' ordinal='15' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <shared-views>
+    <shared-view name='federated.15528qo1bi5ebj15x6a8z112b511'>
+      <datasources>
+        <datasource caption='Sheet1 (Car Sales Data)' name='federated.15528qo1bi5ebj15x6a8z112b511' />
+      </datasources>
+      <datasource-dependencies datasource='federated.15528qo1bi5ebj15x6a8z112b511'>
+        <column datatype='string' name='[Body Style]' role='dimension' type='nominal' />
+        <column datatype='date' name='[Date]' role='dimension' type='ordinal' />
+        <column datatype='string' name='[Engine]' role='dimension' type='nominal' />
+        <column datatype='string' name='[Gender]' role='dimension' type='nominal' />
+        <column datatype='string' name='[Transmission]' role='dimension' type='nominal' />
+        <column-instance column='[Body Style]' derivation='None' name='[none:Body Style:nk]' pivot='key' type='nominal' />
+        <column-instance column='[Date]' derivation='None' name='[none:Date:qk]' pivot='key' type='quantitative' />
+        <column-instance column='[Engine]' derivation='None' name='[none:Engine:nk]' pivot='key' type='nominal' />
+        <column-instance column='[Gender]' derivation='None' name='[none:Gender:nk]' pivot='key' type='nominal' />
+        <column-instance column='[Transmission]' derivation='None' name='[none:Transmission:nk]' pivot='key' type='nominal' />
+      </datasource-dependencies>
+      <filter class='categorical' column='[federated.15528qo1bi5ebj15x6a8z112b511].[none:Body Style:nk]'>
+        <groupfilter function='level-members' level='[none:Body Style:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+      </filter>
+      <filter class='quantitative' column='[federated.15528qo1bi5ebj15x6a8z112b511].[none:Date:qk]' included-values='in-range'>
+        <min>#2020-01-02#</min>
+        <max>#2021-12-31#</max>
+      </filter>
+      <filter class='categorical' column='[federated.15528qo1bi5ebj15x6a8z112b511].[none:Engine:nk]'>
+        <groupfilter function='level-members' level='[none:Engine:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+      </filter>
+      <filter class='categorical' column='[federated.15528qo1bi5ebj15x6a8z112b511].[none:Gender:nk]'>
+        <groupfilter function='level-members' level='[none:Gender:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+      </filter>
+      <filter class='categorical' column='[federated.15528qo1bi5ebj15x6a8z112b511].[none:Transmission:nk]'>
+        <groupfilter function='level-members' level='[none:Transmission:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+      </filter>
+    </shared-view>
+  </shared-views>
+  <worksheets>
+    <worksheet name='Date range'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Sheet1 (Car Sales Data)' name='federated.15528qo1bi5ebj15x6a8z112b511' />
+          </datasources>
+          <datasource-dependencies datasource='federated.15528qo1bi5ebj15x6a8z112b511'>
+            <column datatype='string' name='[Body Style]' role='dimension' type='nominal' />
+            <column caption='Min Date' datatype='date' name='[Calculation_1059190363065229328]' role='dimension' type='ordinal'>
+              <calculation class='tableau' formula='{MIN([Date])}' />
+            </column>
+            <column caption='Max Date' datatype='date' name='[Calculation_1059190363065479185]' role='dimension' type='ordinal'>
+              <calculation class='tableau' formula='{MAX([Date])}' />
+            </column>
+            <column datatype='date' name='[Date]' role='dimension' type='ordinal' />
+            <column datatype='string' name='[Engine]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Gender]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Transmission]' role='dimension' type='nominal' />
+            <column-instance column='[Body Style]' derivation='None' name='[none:Body Style:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calculation_1059190363065229328]' derivation='None' name='[none:Calculation_1059190363065229328:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_1059190363065479185]' derivation='None' name='[none:Calculation_1059190363065479185:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Date]' derivation='None' name='[none:Date:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Engine]' derivation='None' name='[none:Engine:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Gender]' derivation='None' name='[none:Gender:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Transmission]' derivation='None' name='[none:Transmission:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <slices>
+            <column>[federated.15528qo1bi5ebj15x6a8z112b511].[none:Body Style:nk]</column>
+            <column>[federated.15528qo1bi5ebj15x6a8z112b511].[none:Date:qk]</column>
+            <column>[federated.15528qo1bi5ebj15x6a8z112b511].[none:Engine:nk]</column>
+            <column>[federated.15528qo1bi5ebj15x6a8z112b511].[none:Gender:nk]</column>
+            <column>[federated.15528qo1bi5ebj15x6a8z112b511].[none:Transmission:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='table'>
+            <format attr='background-color' value='#00000000' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.15528qo1bi5ebj15x6a8z112b511].[none:Calculation_1059190363065229328:qk]' />
+              <text column='[federated.15528qo1bi5ebj15x6a8z112b511].[none:Calculation_1059190363065479185:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run fontcolor='#ffffff' fontsize='10'>&lt;</run>
+                <run fontcolor='#ffffff' fontsize='10'>[federated.15528qo1bi5ebj15x6a8z112b511].[none:Calculation_1059190363065229328:qk]</run>
+                <run fontcolor='#ffffff' fontsize='10'>&gt; to &lt;</run>
+                <run fontcolor='#ffffff' fontsize='10'>[federated.15528qo1bi5ebj15x6a8z112b511].[none:Calculation_1059190363065479185:qk]</run>
+                <run fontcolor='#ffffff' fontsize='10'>&gt;</run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='cell'>
+                <format attr='text-align' value='center' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{5D11B23F-8CEE-4463-BA8E-F5100FD975BE}' />
+    </worksheet>
+    <worksheet name='YTD Avg Price'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Sheet1 (Car Sales Data)' name='federated.15528qo1bi5ebj15x6a8z112b511' />
+          </datasources>
+          <datasource-dependencies datasource='federated.15528qo1bi5ebj15x6a8z112b511'>
+            <column datatype='string' name='[Body Style]' role='dimension' type='nominal' />
+            <column caption='year to date total sales' datatype='integer' default-format='c&quot;$&quot;#,##0,,.00M;(&quot;$&quot;#,##0,,.00M)' name='[Calculation_1059190362692435968]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='sum (IF &#13;&#10;Year([Date])={fixed : max(year([Date]))}&#13;&#10;then&#13;&#10;[Price ($)]&#13;&#10;end)' />
+            </column>
+            <column caption='YTD car sold' datatype='integer' default-format='c&quot;#&quot;#,##0,.00K;(&quot;#&quot;#,##0,.00K)' name='[Calculation_1059190362699988995]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='count(IF &#13;&#10;year([Date])={max(year([Date]))}&#13;&#10;then&#13;&#10;[Car_id]&#13;&#10;end)' />
+            </column>
+            <column caption='YTD Avg Price' datatype='real' default-format='c&quot;$&quot;#,##0,.00K;(&quot;$&quot;#,##0,.00K)' name='[Calculation_1059190362703781894]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='[Calculation_1059190362692435968]/[Calculation_1059190362699988995]' />
+            </column>
+            <column caption='previous YTD Avg Price' datatype='real' name='[Calculation_1059190362704252935]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='[year to date total sales (copy)_1059190362695512065]/[YTD car sold (copy)_1059190362700963844]' />
+            </column>
+            <column caption='YoY Avg Growth' datatype='real' name='[Calculation_1059190362704887816]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='([Calculation_1059190362703781894]-[Calculation_1059190362704252935])/[Calculation_1059190362704252935]' />
+            </column>
+            <column caption='Car id' datatype='string' name='[Car_id]' role='dimension' type='nominal' />
+            <column datatype='date' name='[Date]' role='dimension' type='ordinal' />
+            <column datatype='string' name='[Engine]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Gender]' role='dimension' type='nominal' />
+            <column datatype='integer' name='[Price ($)]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Transmission]' role='dimension' type='nominal' />
+            <column caption='previous YTD car sold ' datatype='integer' name='[YTD car sold (copy)_1059190362700963844]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='count(IF &#13;&#10;year([Date])={max(year([Date]))}-1&#13;&#10;then&#13;&#10;[Car_id]&#13;&#10;end)' />
+            </column>
+            <column-instance column='[Body Style]' derivation='None' name='[none:Body Style:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Date]' derivation='None' name='[none:Date:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Engine]' derivation='None' name='[none:Engine:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Gender]' derivation='None' name='[none:Gender:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Transmission]' derivation='None' name='[none:Transmission:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calculation_1059190362703781894]' derivation='User' name='[usr:Calculation_1059190362703781894:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_1059190362704887816]' derivation='User' name='[usr:Calculation_1059190362704887816:qk]' pivot='key' type='quantitative' />
+            <column caption=' previous year to date total sales ' datatype='integer' name='[year to date total sales (copy)_1059190362695512065]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='sum (IF &#13;&#10;Year([Date])={fixed : max(year([Date]))}-1&#13;&#10;then&#13;&#10;[Price ($)]&#13;&#10;end)' />
+            </column>
+          </datasource-dependencies>
+          <slices>
+            <column>[federated.15528qo1bi5ebj15x6a8z112b511].[none:Date:qk]</column>
+            <column>[federated.15528qo1bi5ebj15x6a8z112b511].[none:Engine:nk]</column>
+            <column>[federated.15528qo1bi5ebj15x6a8z112b511].[none:Transmission:nk]</column>
+            <column>[federated.15528qo1bi5ebj15x6a8z112b511].[none:Body Style:nk]</column>
+            <column>[federated.15528qo1bi5ebj15x6a8z112b511].[none:Gender:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.15528qo1bi5ebj15x6a8z112b511].[usr:Calculation_1059190362704887816:qk]' value='p0.00%' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#00000000' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.15528qo1bi5ebj15x6a8z112b511].[usr:Calculation_1059190362703781894:qk]' />
+              <text column='[federated.15528qo1bi5ebj15x6a8z112b511].[usr:Calculation_1059190362704887816:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run bold='true' fontcolor='#75a1c7'>YTD Avg Price</run>
+                <run>Æ&#10;</run>
+                <run bold='true' fontcolor='#ffffff' fontsize='15'><![CDATA[<[federated.15528qo1bi5ebj15x6a8z112b511].[usr:Calculation_1059190362703781894:qk]>|]]></run>
+                <run bold='true' fontcolor='#f1ce63'>YoY growth</run>
+                <run fontcolor='#f1ce63'><![CDATA[<[federated.15528qo1bi5ebj15x6a8z112b511].[usr:Calculation_1059190362704887816:qk]>]]></run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='cell'>
+                <format attr='text-align' value='center' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{894AA10B-D62A-4DF8-97E1-40E1BAA841DA}' />
+    </worksheet>
+    <worksheet name='YTD Sales Weekly Trend'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#75a1c7' fontsize='10'>YTD Sales Weekly Trend</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Sheet1 (Car Sales Data)' name='federated.15528qo1bi5ebj15x6a8z112b511' />
+          </datasources>
+          <datasource-dependencies datasource='federated.15528qo1bi5ebj15x6a8z112b511'>
+            <column datatype='string' name='[Body Style]' role='dimension' type='nominal' />
+            <column caption='year to date total sales' datatype='integer' default-format='c&quot;$&quot;#,##0,,.00M;(&quot;$&quot;#,##0,,.00M)' name='[Calculation_1059190362692435968]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='sum (IF &#13;&#10;Year([Date])={fixed : max(year([Date]))}&#13;&#10;then&#13;&#10;[Price ($)]&#13;&#10;end)' />
+            </column>
+            <column datatype='date' name='[Date]' role='dimension' type='ordinal' />
+            <column datatype='string' name='[Engine]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Gender]' role='dimension' type='nominal' />
+            <column datatype='integer' name='[Price ($)]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Transmission]' role='dimension' type='nominal' />
+            <column-instance column='[Body Style]' derivation='None' name='[none:Body Style:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Date]' derivation='None' name='[none:Date:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Engine]' derivation='None' name='[none:Engine:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Gender]' derivation='None' name='[none:Gender:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Transmission]' derivation='None' name='[none:Transmission:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calculation_1059190362692435968]' derivation='User' name='[usr:Calculation_1059190362692435968:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Date]' derivation='Week' name='[wk:Date:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <slices>
+            <column>[federated.15528qo1bi5ebj15x6a8z112b511].[none:Date:qk]</column>
+            <column>[federated.15528qo1bi5ebj15x6a8z112b511].[none:Engine:nk]</column>
+            <column>[federated.15528qo1bi5ebj15x6a8z112b511].[none:Transmission:nk]</column>
+            <column>[federated.15528qo1bi5ebj15x6a8z112b511].[none:Body Style:nk]</column>
+            <column>[federated.15528qo1bi5ebj15x6a8z112b511].[none:Gender:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[federated.15528qo1bi5ebj15x6a8z112b511].[wk:Date:qk]' field-type='quantitative' max='56' min='0' range-type='fixed' scope='cols' type='space' />
+            <encoding attr='space' class='1' field='[federated.15528qo1bi5ebj15x6a8z112b511].[usr:Calculation_1059190362692435968:qk]' field-type='quantitative' fold='true' scope='rows' synchronized='true' type='space' />
+            <format attr='display' class='0' field='[federated.15528qo1bi5ebj15x6a8z112b511].[usr:Calculation_1059190362692435968:qk]' scope='rows' value='false' />
+            <format attr='display' class='1' field='[federated.15528qo1bi5ebj15x6a8z112b511].[usr:Calculation_1059190362692435968:qk]' scope='rows' value='false' />
+            <format attr='title' class='0' field='[federated.15528qo1bi5ebj15x6a8z112b511].[wk:Date:qk]' scope='cols' value='' />
+            <format attr='tick-color' value='#00000000' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='color' data-class='subtotal' scope='cols' value='#ffffff' />
+            <format attr='color' data-class='subtotal' scope='rows' value='#ffffff' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='border-width' data-class='total' value='0' />
+            <format attr='border-style' data-class='total' value='none' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='font-weight' field='[federated.15528qo1bi5ebj15x6a8z112b511].[wk:Date:qk]' value='bold' />
+          </style-rule>
+          <style-rule element='pane'>
+            <format attr='border-width' data-class='total' value='0' />
+            <format attr='border-style' data-class='total' value='none' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='show-null-value-warning' value='false' />
+            <format attr='background-color' value='#00000000' />
+          </style-rule>
+          <style-rule element='dropline'>
+            <format attr='stroke-size' value='0' />
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+          <style-rule element='refline'>
+            <format attr='stroke-size' value='0' />
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='stroke-size' scope='rows' value='0' />
+            <format attr='line-visibility' scope='rows' value='off' />
+          </style-rule>
+          <style-rule element='zeroline'>
+            <format attr='stroke-size' value='0' />
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+          <style-rule element='table-div'>
+            <format attr='stroke-size' scope='rows' value='0' />
+            <format attr='line-visibility' scope='rows' value='off' />
+            <format attr='stroke-size' scope='cols' value='0' />
+            <format attr='line-visibility' scope='cols' value='off' />
+          </style-rule>
+          <style-rule element='header-div'>
+            <format attr='stroke-size' scope='rows' value='0' />
+            <format attr='line-visibility' scope='rows' value='off' />
+          </style-rule>
+          <style-rule element='quick-filter'>
+            <format attr='color' value='#ffffff' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Area' />
+          </pane>
+          <pane id='1' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[federated.15528qo1bi5ebj15x6a8z112b511].[usr:Calculation_1059190362692435968:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Area' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-mode' value='range' />
+                <format attr='mark-labels-show' value='false' />
+                <format attr='mark-color' value='#59a14f' />
+                <format attr='mark-transparency' value='65' />
+              </style-rule>
+              <style-rule element='trendline'>
+                <format attr='stroke-size' value='0' />
+                <format attr='line-visibility' value='off' />
+              </style-rule>
+            </style>
+          </pane>
+          <pane id='2' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[federated.15528qo1bi5ebj15x6a8z112b511].[usr:Calculation_1059190362692435968:qk]' y-index='1'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Line' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-mode' value='range' />
+                <format attr='mark-labels-cull' value='false' />
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-color' value='#4e79a7' />
+                <format attr='mark-markers-mode' value='none' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>([federated.15528qo1bi5ebj15x6a8z112b511].[usr:Calculation_1059190362692435968:qk] + [federated.15528qo1bi5ebj15x6a8z112b511].[usr:Calculation_1059190362692435968:qk])</rows>
+        <cols>[federated.15528qo1bi5ebj15x6a8z112b511].[wk:Date:qk]</cols>
+      </table>
+      <simple-id uuid='{146CBAD8-E47F-49B8-9038-D184F8350A4D}' />
+    </worksheet>
+    <worksheet name='YTD Total Sales by body Style'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#75a1c7' fontsize='8'>YTD Total Sales by body style</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Sheet1 (Car Sales Data)' name='federated.15528qo1bi5ebj15x6a8z112b511' />
+          </datasources>
+          <datasource-dependencies datasource='federated.15528qo1bi5ebj15x6a8z112b511'>
+            <column datatype='string' name='[Body Style]' role='dimension' type='nominal' />
+            <column caption='year to date total sales' datatype='integer' default-format='c&quot;$&quot;#,##0,,.00M;(&quot;$&quot;#,##0,,.00M)' name='[Calculation_1059190362692435968]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='sum (IF &#13;&#10;Year([Date])={fixed : max(year([Date]))}&#13;&#10;then&#13;&#10;[Price ($)]&#13;&#10;end)' />
+            </column>
+            <column datatype='date' name='[Date]' role='dimension' type='ordinal' />
+            <column datatype='string' name='[Engine]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Gender]' role='dimension' type='nominal' />
+            <column datatype='integer' name='[Price ($)]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Transmission]' role='dimension' type='nominal' />
+            <column-instance column='[Body Style]' derivation='None' name='[none:Body Style:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Date]' derivation='None' name='[none:Date:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Engine]' derivation='None' name='[none:Engine:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Gender]' derivation='None' name='[none:Gender:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Transmission]' derivation='None' name='[none:Transmission:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calculation_1059190362692435968]' derivation='User' name='[usr:Calculation_1059190362692435968:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <manual-sort column='[federated.15528qo1bi5ebj15x6a8z112b511].[none:Body Style:nk]' direction='ASC'>
+            <dictionary>
+              <bucket>&quot;Hardtop&quot;</bucket>
+              <bucket>&quot;Hatchback&quot;</bucket>
+              <bucket>&quot;Sedan&quot;</bucket>
+              <bucket>&quot;SUV&quot;</bucket>
+              <bucket>&quot;Passenger&quot;</bucket>
+            </dictionary>
+          </manual-sort>
+          <slices>
+            <column>[federated.15528qo1bi5ebj15x6a8z112b511].[none:Date:qk]</column>
+            <column>[federated.15528qo1bi5ebj15x6a8z112b511].[none:Engine:nk]</column>
+            <column>[federated.15528qo1bi5ebj15x6a8z112b511].[none:Transmission:nk]</column>
+            <column>[federated.15528qo1bi5ebj15x6a8z112b511].[none:Body Style:nk]</column>
+            <column>[federated.15528qo1bi5ebj15x6a8z112b511].[none:Gender:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='table'>
+            <format attr='background-color' value='#00000000' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Pie' />
+            <mark-sizing mark-sizing-setting='marks-scaling-off' />
+            <encodings>
+              <color column='[federated.15528qo1bi5ebj15x6a8z112b511].[none:Body Style:nk]' />
+              <wedge-size column='[federated.15528qo1bi5ebj15x6a8z112b511].[usr:Calculation_1059190362692435968:qk]' />
+              <text column='[federated.15528qo1bi5ebj15x6a8z112b511].[none:Body Style:nk]' />
+              <text column='[federated.15528qo1bi5ebj15x6a8z112b511].[usr:Calculation_1059190362692435968:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run fontcolor='#ffffff' fontsize='7'><![CDATA[<[federated.15528qo1bi5ebj15x6a8z112b511].[none:Body Style:nk]>]]></run>
+                <run>Æ&#10;</run>
+                <run fontcolor='#ffffff' fontsize='7'><![CDATA[<[federated.15528qo1bi5ebj15x6a8z112b511].[usr:Calculation_1059190362692435968:qk]>]]></run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='size' value='1.5492265224456787' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{DF5ABCDC-1CEF-4823-BA0A-8D63C1956FB7}' />
+    </worksheet>
+    <worksheet name='YTD Total sale by color'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#75a1c7' fontsize='9'>YTD Total sale by color</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Sheet1 (Car Sales Data)' name='federated.15528qo1bi5ebj15x6a8z112b511' />
+          </datasources>
+          <datasource-dependencies datasource='federated.15528qo1bi5ebj15x6a8z112b511'>
+            <column datatype='string' name='[Body Style]' role='dimension' type='nominal' />
+            <column caption='year to date total sales' datatype='integer' default-format='c&quot;$&quot;#,##0,,.00M;(&quot;$&quot;#,##0,,.00M)' name='[Calculation_1059190362692435968]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='sum (IF &#13;&#10;Year([Date])={fixed : max(year([Date]))}&#13;&#10;then&#13;&#10;[Price ($)]&#13;&#10;end)' />
+            </column>
+            <column caption='AVG(0)' datatype='real' name='[Calculation_1059190362823790605]' role='measure' type='quantitative' user:unnamed='YTD Total sale by color'>
+              <calculation class='tableau' formula='AVG(0)' />
+            </column>
+            <column caption='AVG(0)' datatype='real' name='[Calculation_1059190362823843855]' role='measure' type='quantitative' user:unnamed='YTD Total sale by color'>
+              <calculation class='tableau' formula='AVG(0)' />
+            </column>
+            <column datatype='string' name='[Color]' role='dimension' type='nominal' />
+            <column datatype='date' name='[Date]' role='dimension' type='ordinal' />
+            <column datatype='string' name='[Engine]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Gender]' role='dimension' type='nominal' />
+            <column datatype='integer' name='[Price ($)]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Transmission]' role='dimension' type='nominal' />
+            <column-instance column='[Body Style]' derivation='None' name='[none:Body Style:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Color]' derivation='None' name='[none:Color:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Date]' derivation='None' name='[none:Date:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Engine]' derivation='None' name='[none:Engine:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Gender]' derivation='None' name='[none:Gender:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Transmission]' derivation='None' name='[none:Transmission:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calculation_1059190362692435968]' derivation='User' name='[usr:Calculation_1059190362692435968:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_1059190362823790605]' derivation='User' name='[usr:Calculation_1059190362823790605:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_1059190362823843855]' derivation='User' name='[usr:Calculation_1059190362823843855:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <slices>
+            <column>[federated.15528qo1bi5ebj15x6a8z112b511].[none:Date:qk]</column>
+            <column>[federated.15528qo1bi5ebj15x6a8z112b511].[none:Engine:nk]</column>
+            <column>[federated.15528qo1bi5ebj15x6a8z112b511].[none:Transmission:nk]</column>
+            <column>[federated.15528qo1bi5ebj15x6a8z112b511].[none:Body Style:nk]</column>
+            <column>[federated.15528qo1bi5ebj15x6a8z112b511].[none:Gender:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[federated.15528qo1bi5ebj15x6a8z112b511].[usr:Calculation_1059190362823843855:qk]' field-type='quantitative' fold='true' scope='rows' type='space' />
+            <format attr='display' class='0' field='[federated.15528qo1bi5ebj15x6a8z112b511].[usr:Calculation_1059190362823790605:qk]' scope='rows' value='false' />
+            <format attr='display' class='0' field='[federated.15528qo1bi5ebj15x6a8z112b511].[usr:Calculation_1059190362823843855:qk]' scope='rows' value='false' />
+            <format attr='tick-color' value='#00000000' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='border-width' data-class='total' value='0' />
+            <format attr='border-style' data-class='total' value='none' />
+          </style-rule>
+          <style-rule element='pane'>
+            <format attr='border-width' data-class='total' value='0' />
+            <format attr='border-style' data-class='total' value='none' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#00000000' />
+          </style-rule>
+          <style-rule element='dropline'>
+            <format attr='stroke-size' value='0' />
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+          <style-rule element='refline'>
+            <format attr='stroke-size' value='0' />
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='stroke-size' scope='rows' value='0' />
+            <format attr='line-visibility' scope='rows' value='off' />
+          </style-rule>
+          <style-rule element='zeroline'>
+            <format attr='stroke-size' value='0' />
+            <format attr='line-visibility' value='off' />
+          </style-rule>
+          <style-rule element='table-div'>
+            <format attr='stroke-size' scope='rows' value='0' />
+            <format attr='line-visibility' scope='rows' value='off' />
+            <format attr='div-level' scope='rows' value='0' />
+            <format attr='stroke-size' scope='cols' value='0' />
+            <format attr='line-visibility' scope='cols' value='off' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Pie' />
+          </pane>
+          <pane id='1' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[federated.15528qo1bi5ebj15x6a8z112b511].[usr:Calculation_1059190362823790605:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Pie' />
+            <mark-sizing mark-sizing-setting='marks-scaling-off' />
+            <encodings>
+              <color column='[federated.15528qo1bi5ebj15x6a8z112b511].[none:Color:nk]' />
+              <wedge-size column='[federated.15528qo1bi5ebj15x6a8z112b511].[usr:Calculation_1059190362692435968:qk]' />
+              <color column='[federated.15528qo1bi5ebj15x6a8z112b511].[:Measure Names]' />
+              <text column='[federated.15528qo1bi5ebj15x6a8z112b511].[none:Color:nk]' />
+              <text column='[federated.15528qo1bi5ebj15x6a8z112b511].[usr:Calculation_1059190362692435968:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run fontcolor='#ffffff' fontsize='8'><![CDATA[<[federated.15528qo1bi5ebj15x6a8z112b511].[none:Color:nk]>]]></run>
+                <run>Æ&#10;</run>
+                <run fontcolor='#ffffff' fontsize='8'><![CDATA[<[federated.15528qo1bi5ebj15x6a8z112b511].[usr:Calculation_1059190362692435968:qk]>]]></run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='size' value='1.4612706899642944' />
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+          <pane id='2' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[federated.15528qo1bi5ebj15x6a8z112b511].[usr:Calculation_1059190362823843855:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Pie' />
+            <mark-sizing mark-sizing-setting='marks-scaling-off' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='size' value='1' />
+                <format attr='mark-color' value='#666666' />
+              </style-rule>
+              <style-rule element='trendline'>
+                <format attr='stroke-size' value='0' />
+                <format attr='line-visibility' value='off' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>([federated.15528qo1bi5ebj15x6a8z112b511].[usr:Calculation_1059190362823790605:qk] + [federated.15528qo1bi5ebj15x6a8z112b511].[usr:Calculation_1059190362823843855:qk])</rows>
+        <cols />
+      </table>
+      <simple-id uuid='{844A8341-08B5-4CA5-AEB4-4E38DF1815E2}' />
+    </worksheet>
+    <worksheet name='YTD car sold'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Sheet1 (Car Sales Data)' name='federated.15528qo1bi5ebj15x6a8z112b511' />
+          </datasources>
+          <datasource-dependencies datasource='federated.15528qo1bi5ebj15x6a8z112b511'>
+            <column datatype='string' name='[Body Style]' role='dimension' type='nominal' />
+            <column caption='YTD car sold' datatype='integer' default-format='c&quot;#&quot;#,##0,.00K;(&quot;#&quot;#,##0,.00K)' name='[Calculation_1059190362699988995]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='count(IF &#13;&#10;year([Date])={max(year([Date]))}&#13;&#10;then&#13;&#10;[Car_id]&#13;&#10;end)' />
+            </column>
+            <column caption='YoY car sold Growth' datatype='real' default-format='p0.00%' name='[Calculation_1059190362701254661]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='([Calculation_1059190362699988995]-[YTD car sold (copy)_1059190362700963844])/[YTD car sold (copy)_1059190362700963844]' />
+            </column>
+            <column caption='Car id' datatype='string' name='[Car_id]' role='dimension' type='nominal' />
+            <column datatype='date' name='[Date]' role='dimension' type='ordinal' />
+            <column datatype='string' name='[Engine]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Gender]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Transmission]' role='dimension' type='nominal' />
+            <column caption='previous YTD car sold ' datatype='integer' name='[YTD car sold (copy)_1059190362700963844]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='count(IF &#13;&#10;year([Date])={max(year([Date]))}-1&#13;&#10;then&#13;&#10;[Car_id]&#13;&#10;end)' />
+            </column>
+            <column-instance column='[Body Style]' derivation='None' name='[none:Body Style:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Date]' derivation='None' name='[none:Date:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Engine]' derivation='None' name='[none:Engine:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Gender]' derivation='None' name='[none:Gender:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Transmission]' derivation='None' name='[none:Transmission:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calculation_1059190362699988995]' derivation='User' name='[usr:Calculation_1059190362699988995:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_1059190362701254661]' derivation='User' name='[usr:Calculation_1059190362701254661:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <slices>
+            <column>[federated.15528qo1bi5ebj15x6a8z112b511].[none:Date:qk]</column>
+            <column>[federated.15528qo1bi5ebj15x6a8z112b511].[none:Engine:nk]</column>
+            <column>[federated.15528qo1bi5ebj15x6a8z112b511].[none:Transmission:nk]</column>
+            <column>[federated.15528qo1bi5ebj15x6a8z112b511].[none:Body Style:nk]</column>
+            <column>[federated.15528qo1bi5ebj15x6a8z112b511].[none:Gender:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='table'>
+            <format attr='background-color' value='#00000000' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.15528qo1bi5ebj15x6a8z112b511].[usr:Calculation_1059190362699988995:qk]' />
+              <text column='[federated.15528qo1bi5ebj15x6a8z112b511].[usr:Calculation_1059190362701254661:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run bold='true' fontcolor='#75a1c7'>YTD cars sold</run>
+                <run>Æ&#10;</run>
+                <run bold='true' fontcolor='#ffffff' fontsize='15'><![CDATA[<[federated.15528qo1bi5ebj15x6a8z112b511].[usr:Calculation_1059190362699988995:qk]>|]]></run>
+                <run bold='true' fontcolor='#f1ce63'>YoY Growth</run>
+                <run fontcolor='#f1ce63'><![CDATA[<[federated.15528qo1bi5ebj15x6a8z112b511].[usr:Calculation_1059190362701254661:qk]>]]></run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='cell'>
+                <format attr='text-align' value='center' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{01E5344B-D5ED-43CD-AB53-2CF90C8AADDB}' />
+    </worksheet>
+    <worksheet name='YTD cars sold by dealer Region'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#75a1c7' fontsize='9'>YTD cars sold by dealer region</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Sheet1 (Car Sales Data)' name='federated.15528qo1bi5ebj15x6a8z112b511' />
+          </datasources>
+          <datasource-dependencies datasource='federated.15528qo1bi5ebj15x6a8z112b511'>
+            <column datatype='string' name='[Body Style]' role='dimension' type='nominal' />
+            <column caption='year to date total sales' datatype='integer' default-format='c&quot;$&quot;#,##0,,.00M;(&quot;$&quot;#,##0,,.00M)' name='[Calculation_1059190362692435968]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='sum (IF &#13;&#10;Year([Date])={fixed : max(year([Date]))}&#13;&#10;then&#13;&#10;[Price ($)]&#13;&#10;end)' />
+            </column>
+            <column datatype='date' name='[Date]' role='dimension' type='ordinal' />
+            <column caption='Dealer Region' datatype='string' name='[Dealer_Region]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Engine]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Gender]' role='dimension' type='nominal' />
+            <column datatype='integer' name='[Price ($)]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Transmission]' role='dimension' type='nominal' />
+            <column-instance column='[Body Style]' derivation='None' name='[none:Body Style:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Date]' derivation='None' name='[none:Date:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Dealer_Region]' derivation='None' name='[none:Dealer_Region:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Engine]' derivation='None' name='[none:Engine:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Gender]' derivation='None' name='[none:Gender:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Transmission]' derivation='None' name='[none:Transmission:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calculation_1059190362692435968]' derivation='User' name='[usr:Calculation_1059190362692435968:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.15528qo1bi5ebj15x6a8z112b511].[none:Dealer_Region:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.15528qo1bi5ebj15x6a8z112b511].[usr:Calculation_1059190362692435968:qk]' shelf='rows' />
+          </shelf-sorts>
+          <slices>
+            <column>[federated.15528qo1bi5ebj15x6a8z112b511].[none:Date:qk]</column>
+            <column>[federated.15528qo1bi5ebj15x6a8z112b511].[none:Engine:nk]</column>
+            <column>[federated.15528qo1bi5ebj15x6a8z112b511].[none:Transmission:nk]</column>
+            <column>[federated.15528qo1bi5ebj15x6a8z112b511].[none:Body Style:nk]</column>
+            <column>[federated.15528qo1bi5ebj15x6a8z112b511].[none:Gender:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='display' class='0' field='[federated.15528qo1bi5ebj15x6a8z112b511].[usr:Calculation_1059190362692435968:qk]' scope='cols' value='false' />
+            <format attr='stroke-color' scope='cols' value='#f5f5f500' />
+            <format attr='tick-color' scope='cols' value='#00000000' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='band-color' scope='rows' value='#00000000' />
+          </style-rule>
+          <style-rule element='pane'>
+            <format attr='band-color' scope='rows' value='#00000000' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#00000000' />
+            <format attr='band-size' scope='rows' value='0' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='rows' value='false' />
+          </style-rule>
+          <style-rule element='dropline'>
+            <format attr='stroke-size' scope='cols' value='0' />
+            <format attr='line-visibility' scope='cols' value='off' />
+          </style-rule>
+          <style-rule element='refline'>
+            <format attr='stroke-size' scope='cols' value='0' />
+            <format attr='line-visibility' scope='cols' value='off' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='stroke-size' scope='cols' value='0' />
+            <format attr='line-visibility' scope='cols' value='off' />
+          </style-rule>
+          <style-rule element='zeroline'>
+            <format attr='stroke-size' scope='cols' value='0' />
+            <format attr='line-visibility' scope='cols' value='off' />
+          </style-rule>
+          <_.fcp.IndividualControlFormatting.true...style-rule element='legend'>
+            <_.fcp.IndividualControlFormatting.true...format attr='color' field='[federated.15528qo1bi5ebj15x6a8z112b511].[none:Transmission:nk]' id='legend-color' value='#ffffff' />
+          </_.fcp.IndividualControlFormatting.true...style-rule>
+          <style-rule element='legend-title-text'>
+            <format attr='color' field='[federated.15528qo1bi5ebj15x6a8z112b511].[none:Transmission:nk]' value='Transmission'>
+              <formatted-text>
+                <run bold='true' fontcolor='#ffffff'>Transmission</run>
+              </formatted-text>
+            </format>
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.15528qo1bi5ebj15x6a8z112b511].[none:Transmission:nk]' />
+              <text column='[federated.15528qo1bi5ebj15x6a8z112b511].[usr:Calculation_1059190362692435968:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run bold='true'>&lt;</run>
+                <run bold='true'>[federated.15528qo1bi5ebj15x6a8z112b511].[usr:Calculation_1059190362692435968:qk]</run>
+                <run bold='true'>&gt;</run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.15528qo1bi5ebj15x6a8z112b511].[none:Dealer_Region:nk]</rows>
+        <cols>[federated.15528qo1bi5ebj15x6a8z112b511].[usr:Calculation_1059190362692435968:qk]</cols>
+      </table>
+      <simple-id uuid='{44923FD3-2A83-4B70-B70F-DFDB06993821}' />
+    </worksheet>
+    <worksheet name='company- wise sale trend'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#75a1c7' fontsize='9'>Company-Wise sale Trend</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Sheet1 (Car Sales Data)' name='federated.15528qo1bi5ebj15x6a8z112b511' />
+          </datasources>
+          <datasource-dependencies datasource='federated.15528qo1bi5ebj15x6a8z112b511'>
+            <column datatype='string' name='[Body Style]' role='dimension' type='nominal' />
+            <column caption='year to date total sales' datatype='integer' default-format='c&quot;$&quot;#,##0,,.00M;(&quot;$&quot;#,##0,,.00M)' name='[Calculation_1059190362692435968]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='sum (IF &#13;&#10;Year([Date])={fixed : max(year([Date]))}&#13;&#10;then&#13;&#10;[Price ($)]&#13;&#10;end)' />
+            </column>
+            <column caption='YTD car sold' datatype='integer' default-format='c&quot;#&quot;#,##0,.00K;(&quot;#&quot;#,##0,.00K)' name='[Calculation_1059190362699988995]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='count(IF &#13;&#10;year([Date])={max(year([Date]))}&#13;&#10;then&#13;&#10;[Car_id]&#13;&#10;end)' />
+            </column>
+            <column caption='YTD Avg Price' datatype='real' default-format='c&quot;$&quot;#,##0,.00K;(&quot;$&quot;#,##0,.00K)' name='[Calculation_1059190362703781894]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='[Calculation_1059190362692435968]/[Calculation_1059190362699988995]' />
+            </column>
+            <column caption='Car id' datatype='string' name='[Car_id]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Company]' role='dimension' type='nominal' />
+            <column datatype='date' name='[Date]' role='dimension' type='ordinal' />
+            <column datatype='string' name='[Engine]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Gender]' role='dimension' type='nominal' />
+            <column datatype='integer' name='[Price ($)]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Transmission]' role='dimension' type='nominal' />
+            <column-instance column='[Body Style]' derivation='None' name='[none:Body Style:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Company]' derivation='None' name='[none:Company:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Date]' derivation='None' name='[none:Date:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Engine]' derivation='None' name='[none:Engine:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Gender]' derivation='None' name='[none:Gender:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Transmission]' derivation='None' name='[none:Transmission:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calculation_1059190362692435968]' derivation='User' name='[pcto:usr:Calculation_1059190362692435968:qk]' pivot='key' type='quantitative'>
+              <table-calc ordering-type='Columns' type='PctTotal' />
+            </column-instance>
+            <column-instance column='[Calculation_1059190362692435968]' derivation='User' name='[usr:Calculation_1059190362692435968:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_1059190362699988995]' derivation='User' name='[usr:Calculation_1059190362699988995:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_1059190362703781894]' derivation='User' name='[usr:Calculation_1059190362703781894:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.15528qo1bi5ebj15x6a8z112b511].[:Measure Names]'>
+            <groupfilter function='union' user:op='manual'>
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.15528qo1bi5ebj15x6a8z112b511].[usr:Calculation_1059190362699988995:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.15528qo1bi5ebj15x6a8z112b511].[usr:Calculation_1059190362703781894:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.15528qo1bi5ebj15x6a8z112b511].[usr:Calculation_1059190362692435968:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.15528qo1bi5ebj15x6a8z112b511].[pcto:usr:Calculation_1059190362692435968:qk]&quot;' />
+            </groupfilter>
+          </filter>
+          <manual-sort column='[federated.15528qo1bi5ebj15x6a8z112b511].[:Measure Names]' direction='ASC'>
+            <dictionary>
+              <bucket>&quot;[federated.15528qo1bi5ebj15x6a8z112b511].[usr:Calculation_1059190362699988995:qk]&quot;</bucket>
+              <bucket>&quot;[federated.15528qo1bi5ebj15x6a8z112b511].[usr:Calculation_1059190362703781894:qk]&quot;</bucket>
+              <bucket>&quot;[federated.15528qo1bi5ebj15x6a8z112b511].[usr:Calculation_1059190362692435968:qk]&quot;</bucket>
+              <bucket>&quot;[federated.15528qo1bi5ebj15x6a8z112b511].[pcto:usr:Calculation_1059190362692435968:qk]&quot;</bucket>
+            </dictionary>
+          </manual-sort>
+          <slices>
+            <column>[federated.15528qo1bi5ebj15x6a8z112b511].[:Measure Names]</column>
+            <column>[federated.15528qo1bi5ebj15x6a8z112b511].[none:Date:qk]</column>
+            <column>[federated.15528qo1bi5ebj15x6a8z112b511].[none:Engine:nk]</column>
+            <column>[federated.15528qo1bi5ebj15x6a8z112b511].[none:Transmission:nk]</column>
+            <column>[federated.15528qo1bi5ebj15x6a8z112b511].[none:Body Style:nk]</column>
+            <column>[federated.15528qo1bi5ebj15x6a8z112b511].[none:Gender:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='header'>
+            <format attr='band-color' scope='rows' value='#00000000' />
+          </style-rule>
+          <style-rule element='mark'>
+            <encoding attr='color' field='[federated.15528qo1bi5ebj15x6a8z112b511].[usr:Calculation_1059190362699988995:qk]' num-steps='5' palette='blue_10_0' reverse='true' type='interpolated' />
+            <encoding attr='color' field='[federated.15528qo1bi5ebj15x6a8z112b511].[usr:Calculation_1059190362703781894:qk]' num-steps='5' palette='orange_10_0' reverse='true' type='interpolated' />
+            <encoding attr='color' field='[federated.15528qo1bi5ebj15x6a8z112b511].[usr:Calculation_1059190362692435968:qk]' num-steps='5' palette='purple_10_0' reverse='true' type='interpolated' />
+            <encoding attr='color' field='[federated.15528qo1bi5ebj15x6a8z112b511].[pcto:usr:Calculation_1059190362692435968:qk]' num-steps='5' palette='green_10_0' reverse='true' type='interpolated' />
+          </style-rule>
+          <style-rule element='pane'>
+            <format attr='band-color' scope='rows' value='#00000000' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#00000000' />
+            <format attr='band-size' scope='rows' value='0' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='font-family' value='Segoe UI Semibold' />
+            <format attr='color' value='#ffffff' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.15528qo1bi5ebj15x6a8z112b511].[Multiple Values]' separate-domains='true' />
+              <text column='[federated.15528qo1bi5ebj15x6a8z112b511].[Multiple Values]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.15528qo1bi5ebj15x6a8z112b511].[none:Company:nk]</rows>
+        <cols>[federated.15528qo1bi5ebj15x6a8z112b511].[:Measure Names]</cols>
+      </table>
+      <simple-id uuid='{0A0A6405-B559-4BCC-A0B5-5DAE979612D2}' />
+    </worksheet>
+    <worksheet name='year to date total sales'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontsize='9'>year to date total sale</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Sheet1 (Car Sales Data)' name='federated.15528qo1bi5ebj15x6a8z112b511' />
+          </datasources>
+          <datasource-dependencies datasource='federated.15528qo1bi5ebj15x6a8z112b511'>
+            <column datatype='string' name='[Body Style]' role='dimension' type='nominal' />
+            <column caption='year to date total sales' datatype='integer' default-format='c&quot;$&quot;#,##0,,.00M;(&quot;$&quot;#,##0,,.00M)' name='[Calculation_1059190362692435968]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='sum (IF &#13;&#10;Year([Date])={fixed : max(year([Date]))}&#13;&#10;then&#13;&#10;[Price ($)]&#13;&#10;end)' />
+            </column>
+            <column caption='year on y sales growth' datatype='real' name='[Calculation_1059190362696065026]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='([Calculation_1059190362692435968]-[year to date total sales (copy)_1059190362695512065])/[year to date total sales (copy)_1059190362695512065]' />
+            </column>
+            <column datatype='date' name='[Date]' role='dimension' type='ordinal' />
+            <column datatype='string' name='[Engine]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Gender]' role='dimension' type='nominal' />
+            <column datatype='integer' name='[Price ($)]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Transmission]' role='dimension' type='nominal' />
+            <column-instance column='[Body Style]' derivation='None' name='[none:Body Style:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Date]' derivation='None' name='[none:Date:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Engine]' derivation='None' name='[none:Engine:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Gender]' derivation='None' name='[none:Gender:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Transmission]' derivation='None' name='[none:Transmission:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calculation_1059190362692435968]' derivation='User' name='[usr:Calculation_1059190362692435968:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_1059190362696065026]' derivation='User' name='[usr:Calculation_1059190362696065026:qk]' pivot='key' type='quantitative' />
+            <column caption=' previous year to date total sales ' datatype='integer' name='[year to date total sales (copy)_1059190362695512065]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='sum (IF &#13;&#10;Year([Date])={fixed : max(year([Date]))}-1&#13;&#10;then&#13;&#10;[Price ($)]&#13;&#10;end)' />
+            </column>
+          </datasource-dependencies>
+          <slices>
+            <column>[federated.15528qo1bi5ebj15x6a8z112b511].[none:Date:qk]</column>
+            <column>[federated.15528qo1bi5ebj15x6a8z112b511].[none:Engine:nk]</column>
+            <column>[federated.15528qo1bi5ebj15x6a8z112b511].[none:Transmission:nk]</column>
+            <column>[federated.15528qo1bi5ebj15x6a8z112b511].[none:Body Style:nk]</column>
+            <column>[federated.15528qo1bi5ebj15x6a8z112b511].[none:Gender:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.15528qo1bi5ebj15x6a8z112b511].[usr:Calculation_1059190362696065026:qk]' value='p0.00%' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#00000000' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.15528qo1bi5ebj15x6a8z112b511].[usr:Calculation_1059190362696065026:qk]' />
+              <text column='[federated.15528qo1bi5ebj15x6a8z112b511].[usr:Calculation_1059190362692435968:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run bold='true' fontcolor='#75a1c7'>YTD total sales</run>
+                <run>Æ&#10;</run>
+                <run bold='true' fontcolor='#ffffff' fontsize='15'><![CDATA[<[federated.15528qo1bi5ebj15x6a8z112b511].[usr:Calculation_1059190362696065026:qk]>|]]></run>
+                <run bold='true' fontcolor='#d3b348'>YoY growth</run>
+                <run bold='true' fontcolor='#d3b348' fontsize='10'><![CDATA[<[federated.15528qo1bi5ebj15x6a8z112b511].[usr:Calculation_1059190362692435968:qk]>]]></run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='cell'>
+                <format attr='text-align' value='center' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{DFBA2651-A109-4B7F-B8DF-CE0280BD883F}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='Dashboard 1'>
+      <style />
+      <size maxheight='550' maxwidth='1100' minheight='550' minwidth='1100' preset-index='8' sizing-mode='fixed' />
+      <datasources>
+        <datasource caption='Sheet1 (Car Sales Data)' name='federated.15528qo1bi5ebj15x6a8z112b511' />
+      </datasources>
+      <datasource-dependencies datasource='federated.15528qo1bi5ebj15x6a8z112b511'>
+        <column datatype='string' name='[Body Style]' role='dimension' type='nominal' />
+        <column datatype='date' name='[Date]' role='dimension' type='ordinal' />
+        <column datatype='string' name='[Engine]' role='dimension' type='nominal' />
+        <column datatype='string' name='[Gender]' role='dimension' type='nominal' />
+        <column datatype='string' name='[Transmission]' role='dimension' type='nominal' />
+        <column-instance column='[Body Style]' derivation='None' name='[none:Body Style:nk]' pivot='key' type='nominal' />
+        <column-instance column='[Date]' derivation='None' name='[none:Date:qk]' pivot='key' type='quantitative' />
+        <column-instance column='[Engine]' derivation='None' name='[none:Engine:nk]' pivot='key' type='nominal' />
+        <column-instance column='[Gender]' derivation='None' name='[none:Gender:nk]' pivot='key' type='nominal' />
+        <column-instance column='[Transmission]' derivation='None' name='[none:Transmission:nk]' pivot='key' type='nominal' />
+      </datasource-dependencies>
+      <zones>
+        <zone h='100000' id='2' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='97090' id='1' is-scaled='1' param='C:/Users/Admin/Downloads/Car Sales Background.jpg' type-v2='bitmap' w='98546' x='727' y='1455'>
+            <zone-style>
+              <format attr='border-color' value='#000000' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='4' />
+            </zone-style>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+        <zone h='9273' id='3' name='year to date total sales' show-title='false' w='23091' x='19727' y='13273' />
+        <zone h='9273' id='4' name='YTD car sold' show-title='false' w='22636' x='68636' y='13091' />
+        <zone h='8909' id='5' name='YTD Avg Price' show-title='false' w='22727' x='44273' y='13455' />
+        <zone forceUpdate='true' h='5455' id='6' type-v2='text' w='29909' x='36455' y='4727'>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#f1ce63' fontname='Tw Cen MT Condensed Extra Bold' fontsize='22'>CAR SALES DASHBOARD</run>
+          </formatted-text>
+        </zone>
+        <zone h='5636' id='7' is-scaled='1' param='C:/Users/Admin/Downloads/Sales Icon.png' type-v2='bitmap' w='6818' x='37818' y='12545' />
+        <zone h='5455' id='8' is-scaled='1' param='C:/Users/Admin/Downloads/Avg Price Icon.png' type-v2='bitmap' w='5182' x='62545' y='13091' />
+        <zone h='5273' id='9' is-scaled='1' param='C:/Users/Admin/Downloads/Cars Sold Icon.png' type-v2='bitmap' w='4636' x='87636' y='12727' />
+        <zone h='11818' id='10' is-scaled='1' param='C:/Users/Admin/Downloads/Car Icon.png' type-v2='bitmap' w='17364' x='26182' y='1455' />
+        <zone h='33273' id='11' name='YTD Sales Weekly Trend' w='30818' x='19818' y='26000' />
+        <zone h='33273' id='12' name='YTD Total Sales by body Style' w='18818' x='52182' y='25818' />
+        <zone h='33273' id='13' name='YTD Total sale by color' w='19000' x='72364' y='25636' />
+        <zone h='33273' id='14' name='YTD cars sold by dealer Region' w='30818' x='19909' y='62000' />
+        <zone h='4364' id='15' type-v2='dashboard-object' w='2182' x='50727' y='62000'>
+          <button action=''>
+            <toggle-action>tabdoc:toggle-button-click-action window-id=&quot;{4FCA6F15-4D3D-4A65-88FE-CBC4C17A3BAF}&quot; zone-id=&quot;15&quot; zone-ids=[14]</toggle-action>
+            <button-visual-state />
+            <button-visual-state />
+          </button>
+        </zone>
+        <zone h='10545' id='16' name='YTD cars sold by dealer Region' pane-specification-id='0' param='[federated.15528qo1bi5ebj15x6a8z112b511].[none:Transmission:nk]' show-title='false' type-v2='color' w='8000' x='44091' y='82727' />
+        <zone h='33273' id='17' name='company- wise sale trend' w='39000' x='52455' y='62727' />
+        <zone forceUpdate='true' h='4909' id='18' type-v2='text' w='9636' x='8727' y='15455'>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#ffffff' fontsize='10'>SALES</run>
+            <run bold='true' fontalignment='1' fontcolor='#75a1c7' fontsize='10'> INSIGHT</run>
+          </formatted-text>
+        </zone>
+        <zone h='5455' id='19' type-v2='text' w='9091' x='8818' y='26364'>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#ffffff'>Filtet Pannel</run>
+          </formatted-text>
+        </zone>
+        <zone h='11091' id='20' name='YTD Sales Weekly Trend' param='[federated.15528qo1bi5ebj15x6a8z112b511].[none:Date:qk]' type-v2='filter' values='database' w='10000' x='8727' y='33091'>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='background-color' value='#666666' />
+          </zone-style>
+        </zone>
+        <zone h='8182' id='21' mode='checkdropdown' name='YTD Sales Weekly Trend' param='[federated.15528qo1bi5ebj15x6a8z112b511].[none:Transmission:nk]' type-v2='filter' values='database' w='10182' x='8455' y='47455'>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='background-color' value='#666666' />
+          </zone-style>
+        </zone>
+        <zone h='9091' id='22' mode='checkdropdown' name='YTD Sales Weekly Trend' param='[federated.15528qo1bi5ebj15x6a8z112b511].[none:Body Style:nk]' type-v2='filter' values='database' w='10091' x='8364' y='58909'>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='background-color' value='#666666' />
+          </zone-style>
+        </zone>
+        <zone h='9818' id='23' mode='checkdropdown' name='YTD Sales Weekly Trend' param='[federated.15528qo1bi5ebj15x6a8z112b511].[none:Engine:nk]' type-v2='filter' values='database' w='9818' x='8455' y='71091'>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='background-color' value='#666666' />
+          </zone-style>
+        </zone>
+        <zone h='9818' id='24' mode='checkdropdown' name='YTD Sales Weekly Trend' param='[federated.15528qo1bi5ebj15x6a8z112b511].[none:Gender:nk]' type-v2='filter' values='database' w='10000' x='8545' y='83818'>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='background-color' value='#666666' />
+          </zone-style>
+        </zone>
+        <zone h='6182' id='25' name='Date range' show-title='false' w='16182' x='75091' y='3636' />
+        <zone h='4364' id='26' is-scaled='1' param='C:/Users/Admin/Downloads/calendar.png' type-v2='bitmap' w='3818' x='73091' y='4909' />
+      </zones>
+      <simple-id uuid='{298115FA-4E99-4443-8068-096A6E7D4787}' />
+    </dashboard>
+  </dashboards>
+  <windows source-height='30'>
+    <window class='worksheet' name='year to date total sales'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+        <default-map-tool-selection tool='2' />
+      </viewpoint>
+      <simple-id uuid='{7ABDFF9F-B965-43FB-86C9-7C1E4F70EDCA}' />
+    </window>
+    <window class='worksheet' name='YTD car sold'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{EDEBACFD-E2F0-4181-88AB-A134A7878863}' />
+    </window>
+    <window class='worksheet' name='YTD Avg Price'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{F78E73E7-5A34-46FA-8286-E3C7A8A12332}' />
+    </window>
+    <window class='dashboard' maximized='true' name='Dashboard 1'>
+      <viewpoints>
+        <viewpoint name='Date range'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='YTD Avg Price'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='YTD Sales Weekly Trend'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='YTD Total Sales by body Style'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='YTD Total sale by color'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='YTD car sold'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='YTD cars sold by dealer Region'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='company- wise sale trend'>
+          <zoom type='fit-width' />
+        </viewpoint>
+        <viewpoint name='year to date total sales'>
+          <zoom type='entire-view' />
+        </viewpoint>
+      </viewpoints>
+      <active id='13' />
+      <simple-id uuid='{4FCA6F15-4D3D-4A65-88FE-CBC4C17A3BAF}' />
+    </window>
+    <window class='worksheet' name='YTD Sales Weekly Trend'>
+      <cards>
+        <edge name='left'>
+          <strip size='112'>
+            <card type='pages' />
+            <card type='filters' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{A9B84DFA-D3B6-4660-B5FD-C7BCFEE82D1D}' />
+    </window>
+    <window class='worksheet' name='YTD Total Sales by body Style'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.15528qo1bi5ebj15x6a8z112b511].[none:Body Style:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{B1365120-4A4F-4CAC-AB35-12F4535FE3D5}' />
+    </window>
+    <window class='worksheet' name='YTD Total sale by color'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='1' param='[federated.15528qo1bi5ebj15x6a8z112b511].[none:Color:nk]&#10;[federated.15528qo1bi5ebj15x6a8z112b511].[:Measure Names]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{A08ACA12-3554-4C34-AD36-10D7097D8660}' />
+    </window>
+    <window class='worksheet' name='YTD cars sold by dealer Region'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.15528qo1bi5ebj15x6a8z112b511].[none:Transmission:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{FB8DDA7A-DFAB-4344-B947-061717814BE6}' />
+    </window>
+    <window class='worksheet' name='company- wise sale trend'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+            <card type='measures' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.15528qo1bi5ebj15x6a8z112b511].[usr:Calculation_1059190362699988995:qk]' type='color' />
+            <card pane-specification-id='0' param='[federated.15528qo1bi5ebj15x6a8z112b511].[usr:Calculation_1059190362703781894:qk]' type='color' />
+            <card pane-specification-id='0' param='[federated.15528qo1bi5ebj15x6a8z112b511].[usr:Calculation_1059190362692435968:qk]' type='color' />
+            <card pane-specification-id='0' param='[federated.15528qo1bi5ebj15x6a8z112b511].[pcto:usr:Calculation_1059190362692435968:qk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='fit-width' />
+      </viewpoint>
+      <simple-id uuid='{BB7AB218-CBE2-4EDE-B3BD-CB4CE53D328B}' />
+    </window>
+    <window class='worksheet' name='Date range'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{5919A25F-872E-4F5D-A842-A0424FF7A9DB}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='192' name='Dashboard 1' width='192'>
+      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
+      zUoArPCh5v8Blr8ZLf9jzL4AAAAASUVORK5CYII=
+    </thumbnail>
+    <thumbnail height='192' name='Date range' width='192'>
+      iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAACXBIWXMAAA7DAAAOwwHHb6hk
+      AAACFUlEQVR4nO3TMQEAIAzAMMC/5yFjRxMFfXpnZg5Eve0A2GQA0gxAmgFIMwBpBiDNAKQZ
+      gDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFI
+      MwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQD
+      kGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBp
+      BiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA
+      0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDN
+      AKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxA
+      mgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZ
+      gDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFI
+      MwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKR9Y+0F
+      fBUOM1sAAAAASUVORK5CYII=
+    </thumbnail>
+    <thumbnail height='192' name='YTD Total Sales by body Style' width='192'>
+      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
+    </thumbnail>
+    <thumbnail height='192' name='YTD Total sale by color' width='192'>
+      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
+      gg==
+    </thumbnail>
+    <thumbnail height='192' name='YTD cars sold by dealer Region' width='192'>
+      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
+      AElFTkSuQmCC
+    </thumbnail>
+    <thumbnail height='192' name='year to date total sales' width='192'>
+      iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAACXBIWXMAAA7DAAAOwwHHb6hk
+      AAACFUlEQVR4nO3TMQEAIAzAMMC/5yFjRxMFfXpnZg5Eve0A2GQA0gxAmgFIMwBpBiDNAKQZ
+      gDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFI
+      MwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQD
+      kGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBp
+      BiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA
+      0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDN
+      AKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxA
+      mgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZ
+      gDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFI
+      MwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKR9Y+0F
+      fBUOM1sAAAAASUVORK5CYII=
+    </thumbnail>
+  </thumbnails>
+</workbook>
